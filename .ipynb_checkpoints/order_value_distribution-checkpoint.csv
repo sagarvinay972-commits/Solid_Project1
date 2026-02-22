@@ -1,0 +1,6 @@
+order_value_range,order_count,avg_value,total_revenue
+"Under 50",4,44,176
+"50 to 99",24,78,1870
+"100 to 249",59,169,9968
+"250 to 499",48,350,16799
+"500 Plus",15,656,9833
